@@ -2,7 +2,9 @@
 [https://waffle.io/thomaskuestner/CNNArt](https://waffle.io/thomaskuestner/CNNArt)
 
 # Slack updates
-follow the development process or ask questions via Slack: kspaceastronauts.slack.com #cnnart
+follow the development process or ask questions via Slack: 
+https://kspaceastronauts.slack.com 
+#cnnart
 
 # Repository layout
 ```
