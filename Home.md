@@ -3,8 +3,8 @@
 
 # Slack updates
 follow the development process or ask questions via Slack: 
-https://kspaceastronauts.slack.com 
-#cnnart
+
+https://kspaceastronauts.slack.com #cnnart
 
 # Repository layout
 ```
